@@ -1,0 +1,33 @@
+{
+  "name": "time-millionaire",
+  "version": "1.0.0",
+  "description": "Calculate your true hourly worth and build a system to systematically buy back your time",
+  "author": "MosesWekesa",
+  "tags": ["productivity", "lifestyle", "personal-finance", "time-management", "freedom", "lifestyle-design"],
+  "category": "lifestyle",
+  "requiredTools": [],
+  "conditions": {
+    "minTools": 0,
+    "requiresCredentials": false
+  },
+  "instructions": "Help users calculate their true hourly value based on total compensation, identify time leaks, and build a personalized time reclamation system. Show them exactly how many hours/weeks of freedom they're buying back by optimizing their time.",
+  "examples": [
+    "I work full-time but feel busy all the time",
+    "What's my hour worth?",
+    "How do I buy back my time?",
+    "I'm burning out but don't know why",
+    "Help me understand if I'm being paid fairly for my time"
+  ],
+  "triggers": [
+    "hourly worth",
+    "time freedom",
+    "buy back time",
+    "value of time",
+    "time management",
+    "productivity",
+    "work life balance",
+    "financial freedom"
+  ],
+  "color": "#10B981",
+  "icon": "clock"
+}
