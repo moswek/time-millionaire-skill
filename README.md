@@ -1,4 +1,4 @@
-# Time Millionaire
+# Time Millionaire Skill
 
 An AI skill that calculates your true hourly worth and shows you how to systematically buy back your time.
 
@@ -31,7 +31,7 @@ Required files:
 ## Files
 
 ```
-time-millionaire/
+time-millionaire-skill/
 ├── SKILL.md       # Skill logic and response format
 ├── skill.json     # Manifest (name, version, triggers)
 ├── tools.json     # Required empty tools file
